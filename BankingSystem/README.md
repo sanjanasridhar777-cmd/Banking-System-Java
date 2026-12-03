@@ -135,7 +135,7 @@ Thank you for using our bank!
 - [View Sample Input](input.txt)
 - [View Program Output](sample-output.txt)
 - [View Java Source Code](BankingSystem.java)
-- [Project Documentation](DOCUMENTATION.md)
+- [Project Documentation](docs/DOCUMENTATION.md)
 
 ## Output Screenshots
 
@@ -170,7 +170,7 @@ Thank you for using our bank!
 
 For detailed information about the project, modules, program logic, testing, and future enhancements:
 
-[Read Complete Project Documentation](DOCUMENTATION.md)
+[View Project Documentation](docs/DOCUMENTATION.md)
 
 ## Future Enhancements
 
@@ -197,6 +197,6 @@ This is a beginner-level educational project. Account information is stored temp
 
 ## Developed By
 
-**Sanjana Sridhar**
+**Sanjana S**
 
 Java Internship Project
