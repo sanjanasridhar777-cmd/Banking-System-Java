@@ -1,0 +1,29 @@
+===== BANKING SYSTEM =====
+1. Create Account
+2. Deposit Money
+3. Withdraw Money
+4. Check Balance
+5. Account Details
+6. Exit
+
+Enter your choice: 1
+
+Enter your name: Sanjana
+Enter account number: 12345
+Enter initial deposit: 5000
+
+Account created successfully!
+
+Enter your choice: 2
+Enter deposit amount: 2000
+Money deposited successfully!
+
+Enter your choice: 3
+Enter withdrawal amount: 1000
+Withdrawal successful!
+
+Enter your choice: 4
+Available Balance: Rs.6000.0
+
+Enter your choice: 6
+Thank you for using our bank!
