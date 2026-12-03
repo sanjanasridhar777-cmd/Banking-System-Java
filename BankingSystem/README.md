@@ -133,26 +133,26 @@ Thank you for using our bank!
 ## Input and Output Files
 
 - [View Sample Input](input.txt)
-- [View Program Output](output.txt)
+- [View Program Output](sample-output.txt)
 - [View Java Source Code](BankingSystem.java)
 
 ## Output Screenshots
 
 ### 1. Banking System Menu
 
-![Banking System Menu](screenshots/banking-system-menu.png)
+![Banking System Menu](screenshot/banking-system-menu.png)
 
 ### 2. Account Creation
 
-![Account Creation](screenshots/account-creation.png)
+![Account Creation](screenshot/account-creation.png)
 
 ### 3. Deposit Money
 
-![Deposit Output](screenshots/deposit-output.png)
+![Deposit Output](screenshot/deposit-output.png)
 
 ### 4. Withdrawal
 
-![Withdrawal Output](screenshots/withdrawal-output.png)
+![Withdrawal Output](screenshot/withdrawal-output.png)
 
 ## Concepts Implemented
 
