@@ -2,15 +2,15 @@
 
 ## Internship Details
 
-- **Intern ID:** [Enter Your Intern ID]
-- **Full Name:** [Enter Your Full Name]
-- **Internship Duration:** [Enter Number of Weeks]
+- **Intern ID:** [CIS589]
+- **Full Name:** [Sanjana S]
+- **Internship Duration:** [4 Weeks]
 - **Project Name:** Banking System Console Application
 - **Programming Language:** Java
 
 ---
 
-## 📌 Project Overview
+##  Project Overview
 
 The Banking System Console Application is a simple Java-based project that simulates basic banking operations through a console interface.
 
@@ -18,13 +18,13 @@ It allows users to create an account, deposit money, withdraw money, check their
 
 The project demonstrates fundamental Java programming concepts such as variables, conditional statements, loops, switch statements, and user input handling.
 
-## 🎯 Project Scope
+##  Project Scope
 
 The main objective of this project is to develop a simple banking application that performs basic financial operations.
 
 The application provides a menu-driven interface that allows users to interact with different banking features.
 
-## ✨ Features
+##  Features
 
 1. **Create Account** – Create a new bank account.
 2. **Deposit Money** – Add money to the account.
@@ -33,14 +33,14 @@ The application provides a menu-driven interface that allows users to interact w
 5. **Account Details** – Display the account holder's information.
 6. **Exit** – Close the application.
 
-## 💻 Technologies Used
+##  Technologies Used
 
 - Java
 - Visual Studio Code
 - Java Development Kit (JDK)
 - Command Prompt / PowerShell Terminal
 
-## 📂 Project Structure
+##  Project Structure
 
 ```text
 BankingSystem/
@@ -50,7 +50,7 @@ BankingSystem/
 └── DOCUMENTATION.md
 ```
 
-## ⚙️ How to Compile and Run
+## How to Compile and Run
 
 **Step 1:** Open the project folder in Visual Studio Code.
 
@@ -68,7 +68,7 @@ javac BankingSystem.java
 java BankingSystem
 ```
 
-## 🖥️ Sample Output
+##  Sample Output
 
 ```text
 ===== BANKING SYSTEM =====
@@ -96,7 +96,7 @@ Enter your choice: 4
 Available Balance: Rs.7000.0
 ```
 
-## 📚 Concepts Implemented
+##  Concepts Implemented
 
 - Classes and Objects
 - Variables and Data Types
@@ -107,7 +107,7 @@ Available Balance: Rs.7000.0
 - Arithmetic Operators
 - User Input Handling
 
-## 🚀 Future Enhancements
+##  Future Enhancements
 
 - Multiple user accounts
 - PIN-based authentication
@@ -116,12 +116,14 @@ Available Balance: Rs.7000.0
 - Account data storage
 - Graphical User Interface (GUI)
 
-## ⚠️ Limitations
+##  Limitations
 
 This is a beginner-level educational project. Account information is stored temporarily in memory and is not saved after the application closes. It is not intended for real banking transactions.
 
-## 👩‍💻 Developed By
-
-**[Sanjana S]**
+##  Developed By
+[Sanjana S]
 
 Java Internship Project
+**[Sanjana S]**
+
+Java Internship Project{
