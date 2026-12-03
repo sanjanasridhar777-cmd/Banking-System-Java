@@ -1,74 +1,98 @@
-# 🏦 Banking System Console Application
+# Banking System Console Application
 
 ## Internship Details
 
-- **Intern ID:** [CIS589]
-- **Full Name:** [Sanjana S]
-- **Internship Duration:** [4 Weeks]
+- **Intern ID:** CIS589
+- **Full Name:** Sanjana S
+- **Internship Duration:** 4 Weeks
 - **Project Name:** Banking System Console Application
 - **Programming Language:** Java
 
 ---
 
-##  Project Overview
+## Project Overview
 
-The Banking System Console Application is a simple Java-based project that simulates basic banking operations through a console interface.
+The Banking System Console Application is a Java-based project that simulates basic banking operations through a simple console interface.
 
 It allows users to create an account, deposit money, withdraw money, check their account balance, and view account details.
 
-The project demonstrates fundamental Java programming concepts such as variables, conditional statements, loops, switch statements, and user input handling.
+This project demonstrates fundamental Java programming concepts such as variables, conditional statements, loops, switch statements, and user input handling.
 
-##  Project Scope
+## Project Scope
 
-The main objective of this project is to develop a simple banking application that performs basic financial operations.
+The main objective of this project is to develop a simple banking application that performs basic financial operations through a menu-driven console interface.
 
-The application provides a menu-driven interface that allows users to interact with different banking features.
+## Features
 
-##  Features
+- Create a Bank Account
+- Deposit Money
+- Withdraw Money
+- Check Account Balance
+- View Account Details
+- Exit the Application
 
-1. **Create Account** – Create a new bank account.
-2. **Deposit Money** – Add money to the account.
-3. **Withdraw Money** – Withdraw money from the available balance.
-4. **Check Balance** – Display the current account balance.
-5. **Account Details** – Display the account holder's information.
-6. **Exit** – Close the application.
-
-##  Technologies Used
+## Technologies Used
 
 - Java
 - Visual Studio Code
-- Java Development Kit (JDK)
-- Command Prompt / PowerShell Terminal
+- JDK (Java Development Kit)
+- GitHub
 
-##  Project Structure
+## Project Structure
 
 ```text
 BankingSystem/
 │
 ├── BankingSystem.java
 ├── README.md
-└── DOCUMENTATION.md
+├── DOCUMENTATION.md
+├── input.txt
+├── output.txt
+│
+└── screenshots/
+    ├── banking-system-menu.png
+    ├── account-creation.png
+    ├── deposit-output.png
+    └── withdrawal-output.png
 ```
 
 ## How to Compile and Run
 
-**Step 1:** Open the project folder in Visual Studio Code.
+**Step 1:** Download or clone the repository.
 
-**Step 2:** Open the terminal.
+**Step 2:** Open the project folder in Visual Studio Code.
 
-**Step 3:** Compile the Java program.
+**Step 3:** Open the terminal.
+
+**Step 4:** Compile the Java program.
 
 ```bash
 javac BankingSystem.java
 ```
 
-**Step 4:** Execute the program.
+**Step 5:** Run the application.
 
 ```bash
 java BankingSystem
 ```
 
-##  Sample Output
+## Sample Input
+
+```text
+1
+Sanjana
+12345
+5000
+2
+2000
+3
+1000
+4
+5
+6
+```
+
+## Sample Output
 
 ```text
 ===== BANKING SYSTEM =====
@@ -92,11 +116,45 @@ Enter deposit amount: 2000
 
 Money deposited successfully!
 
+Enter your choice: 3
+Enter withdrawal amount: 1000
+
+Withdrawal successful!
+
 Enter your choice: 4
-Available Balance: Rs.7000.0
+
+Available Balance: Rs.6000.0
+
+Enter your choice: 6
+
+Thank you for using our bank!
 ```
 
-##  Concepts Implemented
+## Input and Output Files
+
+- [View Sample Input](input.txt)
+- [View Program Output](output.txt)
+- [View Java Source Code](BankingSystem.java)
+
+## Output Screenshots
+
+### 1. Banking System Menu
+
+![Banking System Menu](screenshots/banking-system-menu.png)
+
+### 2. Account Creation
+
+![Account Creation](screenshots/account-creation.png)
+
+### 3. Deposit Money
+
+![Deposit Output](screenshots/deposit-output.png)
+
+### 4. Withdrawal
+
+![Withdrawal Output](screenshots/withdrawal-output.png)
+
+## Concepts Implemented
 
 - Classes and Objects
 - Variables and Data Types
@@ -107,23 +165,37 @@ Available Balance: Rs.7000.0
 - Arithmetic Operators
 - User Input Handling
 
-##  Future Enhancements
+## Project Documentation
 
-- Multiple user accounts
-- PIN-based authentication
-- Transaction history
-- Database connectivity
-- Account data storage
+For detailed information about the project, modules, program logic, testing, and future enhancements:
+
+[Read Complete Project Documentation](DOCUMENTATION.md)
+
+## Future Enhancements
+
+- Multiple User Accounts
+- PIN-Based Authentication
+- Transaction History
+- Database Connectivity
+- Permanent Account Data Storage
 - Graphical User Interface (GUI)
 
-##  Limitations
+## Limitations
 
 This is a beginner-level educational project. Account information is stored temporarily in memory and is not saved after the application closes. It is not intended for real banking transactions.
 
-##  Developed By
-[Sanjana S]
+## Learning Outcomes
+
+- Improved understanding of Java programming.
+- Practical experience with console-based applications.
+- Knowledge of conditional statements and loops.
+- Understanding of basic banking operations.
+- Experience with GitHub project management.
+
+---
+
+## Developed By
+
+**Sanjana Sridhar**
 
 Java Internship Project
-**[Sanjana S]**
-
-Java Internship Project{
